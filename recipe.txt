@@ -1,7 +1,11 @@
 Favourite recipes
 
-Kebabs
-Tikkas
-Parathas
+Tikkis:
+- Potatoes
+- Breadcrumbs
+- Oil
+- Spices
+- corainder
 
 Favourite recipes for weekends
+pancakes
